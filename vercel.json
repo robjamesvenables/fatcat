@@ -6,6 +6,21 @@
       "source": "/present",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/team-building",
+      "destination": "/#programs",
+      "permanent": false
+    },
+    {
+      "source": "/tours",
+      "destination": "/#programs",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": false
     }
   ]
 }
