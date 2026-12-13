@@ -13,7 +13,7 @@ SLUG = {
     'coral': 'csr-coral-planting', 'vw': 'vw-safari', 'vespa': 'riding-vespa',
     'bedugul': 'fun-team-building-bedugul', 'water': 'team-building-watersport',
     'bromo-mid': 'bromo-midnight', 'bromo-2d1n': 'bromo-2-days-1-night',
-    'group5d': 'bali-corporate-retreat', 'golf': 'bali-golf-getaway',
+    'group5d': 'bali-corporate-retreat', 'golf': 'bali-golf-getaway', 'golf18': 'golf-18-holes',
 }
 
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
