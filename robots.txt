@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fatcat-balitravel.com/sitemap.xml
+Sitemap: https://www.fatcat-balitravel.com/sitemap.xml

@@ -7,7 +7,7 @@ import json, re, html, subprocess, time, os, sys, urllib.parse
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://fatcat-balitravel.com'
+SITE = 'https://www.fatcat-balitravel.com'
 WA = '6285979812615'
 SLUG = {
     'coral': 'csr-coral-planting', 'vw': 'vw-safari', 'vespa': 'riding-vespa',
